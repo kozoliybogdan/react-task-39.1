@@ -9,3 +9,8 @@
 ```bash
 npm install
 npm run dev
+
+```
+
+## Demo (Netlify)
+https://697e3b6898129d8675744b6f--cosmic-mochi-5cf64e.netlify.app/
